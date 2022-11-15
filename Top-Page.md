@@ -1,7 +1,12 @@
-The challenge was to read and parse the HTML code from his website and then use that as the basis for my app. With the TopPage this was relatively easy. 
+The challenge was to read and parse the HTML code from this website and then use that as the basis for my app. With the TopPage this was relatively easy. 
 
 ![Bildschirmfoto 2022-11-14 um 13 39 34](https://user-images.githubusercontent.com/2091581/201663163-77521927-b01a-43ab-afe4-e02a0eee39d3.png)
+This is how it looks on a normal screen
+
+
 ![Bildschirmfoto 2022-11-14 um 12 43 51](https://user-images.githubusercontent.com/2091581/201651910-69ede1ea-44ff-4a63-919d-b75842c2c932.png)
+I have zoomed this a little for readability
+
 
 ```
 <HTML><HEAD>
@@ -91,4 +96,6 @@ or <A HREF=/bg/userevent/13014>active tournaments</A>.
 This is how it looks on the iPad or iPhone
 
 ![IMG_2023](https://user-images.githubusercontent.com/2091581/201664013-bf85397b-1fa6-47c7-9cb0-45b463a2a86e.PNG)
+iPhone XR
 ![IMG_0579](https://user-images.githubusercontent.com/2091581/201664022-2558d7c6-5331-4fa0-8007-839d5d68300e.PNG)
+iPad 7
