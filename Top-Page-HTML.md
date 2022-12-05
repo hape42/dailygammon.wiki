@@ -1,5 +1,3 @@
-The challenge was to read and parse the HTML code from this website and then use that as the basis for my app. With the TopPage this was relatively easy. 
-
 ![Bildschirmfoto 2022-11-14 um 13 39 34](https://user-images.githubusercontent.com/2091581/201663163-77521927-b01a-43ab-afe4-e02a0eee39d3.png)
 This is how it looks on a normal screen
 
