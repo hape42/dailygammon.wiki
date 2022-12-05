@@ -4,8 +4,6 @@ This is how it looks on the iPad or iPhone
 
 <img src="https://user-images.githubusercontent.com/2091581/201664013-bf85397b-1fa6-47c7-9cb0-45b463a2a86e.PNG" alt="iPhone XR" width="300" height="130"> 
 
-iPhone XR
-
 <img src="https://user-images.githubusercontent.com/2091581/201664022-2558d7c6-5331-4fa0-8007-839d5d68300e.PNG" alt="iPad 7" width="300" height="220"> 
 
-iPad 7
+it is a standard ViewController with some Buttons and a TableView.
