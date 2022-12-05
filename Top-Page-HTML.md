@@ -92,9 +92,3 @@ or <A HREF=/bg/userevent/13014>active tournaments</A>.
 
 ```
 
-This is how it looks on the iPad or iPhone
-
-![IMG_2023](https://user-images.githubusercontent.com/2091581/201664013-bf85397b-1fa6-47c7-9cb0-45b463a2a86e.PNG)
-iPhone XR
-![IMG_0579](https://user-images.githubusercontent.com/2091581/201664022-2558d7c6-5331-4fa0-8007-839d5d68300e.PNG)
-iPad 7
