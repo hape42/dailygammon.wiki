@@ -1,1 +1,8 @@
 The challenge was to read and parse the HTML code from this website and then use that as the basis for my app. With the TopPage this was relatively easy. 
+
+This is how it looks on the iPad or iPhone
+
+![IMG_2023](https://user-images.githubusercontent.com/2091581/201664013-bf85397b-1fa6-47c7-9cb0-45b463a2a86e.PNG)
+iPhone XR
+![IMG_0579](https://user-images.githubusercontent.com/2091581/201664022-2558d7c6-5331-4fa0-8007-839d5d68300e.PNG)
+iPad 7
