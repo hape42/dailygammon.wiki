@@ -2,7 +2,10 @@ The challenge was to read and parse the HTML code from this website and then use
 
 This is how it looks on the iPad or iPhone
 
-![IMG_2023](https://user-images.githubusercontent.com/2091581/201664013-bf85397b-1fa6-47c7-9cb0-45b463a2a86e.PNG)
+<img src="https://user-images.githubusercontent.com/2091581/201664013-bf85397b-1fa6-47c7-9cb0-45b463a2a86e.PNG" alt="iPhone XR" width="300" height="130"> 
+
 iPhone XR
-![IMG_0579](https://user-images.githubusercontent.com/2091581/201664022-2558d7c6-5331-4fa0-8007-839d5d68300e.PNG)
+
+<img src="https://user-images.githubusercontent.com/2091581/201664022-2558d7c6-5331-4fa0-8007-839d5d68300e.PNG" alt="iPad 7" width="300" height="220"> 
+
 iPad 7
