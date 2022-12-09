@@ -15,3 +15,10 @@ The menu navigation is explained [here](https://github.com/hape42/dailygammon/wi
 
 ## Buttons
 
+The refresh button should be self-explanatory. 
+Time passes on the server. But a constant query I did not want to install because of the prerformance.
+
+![Bildschirmfoto 2022-12-09 um 09 56 25](https://user-images.githubusercontent.com/2091581/206664408-2d3e409e-15f2-40f9-b562-e309fc47c5ef.png)
+
+![Bildschirmfoto 2022-12-09 um 09 56 53](https://user-images.githubusercontent.com/2091581/206664456-6fb27b8f-962e-4fa7-8814-45a96212c545.png)
+
