@@ -33,4 +33,6 @@ The sorting will be saved in the settings of dailygammon.
 In addition, you can sort by the column titles, both ascending and descending. 
 The active sorting is stored in NSUserDefaults.
 
+## Parse HTML
 
+The most interesting part takes place in **-(void)readTopPage**. There the [HTML](https://github.com/hape42/dailygammon/wiki/Top-Page-HTML) page is parsed and the important information is put into an array
