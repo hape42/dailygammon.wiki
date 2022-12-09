@@ -20,5 +20,17 @@ Time passes on the server. But a constant query I did not want to install becaus
 
 ![Bildschirmfoto 2022-12-09 um 09 56 25](https://user-images.githubusercontent.com/2091581/206664408-2d3e409e-15f2-40f9-b562-e309fc47c5ef.png)
 
+If the user taps one of these 4 buttons, the list is reordered accordingly and a post request is sent to http://dailygammon.com/bg/profile/pref.
 ![Bildschirmfoto 2022-12-09 um 09 56 53](https://user-images.githubusercontent.com/2091581/206664456-6fb27b8f-962e-4fa7-8814-45a96212c545.png)
+
+The sorting will be saved in the settings of dailygammon.
+
+![Bildschirmfoto 2022-12-09 um 17 06 54](https://user-images.githubusercontent.com/2091581/206743680-dfb1575a-e610-4792-afff-a023a82af159.png)
+If the user taps one of these 4 buttons, the list is reordered accordingly and a post request is sent to http://dailygammon.com/bg/profile/pref.
+
+The sorting will be saved in the settings of dailygammon.
+
+In addition, you can sort by the column titles, both ascending and descending. 
+The active sorting is stored in NSUserDefaults.
+
 
