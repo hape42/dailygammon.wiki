@@ -21,11 +21,11 @@ To register your design you need to write (or rather copy/paste) a tiny bit of c
 * Open BoardSchemeVC.m
 * At the beginning of this file you'll see the declaration of a variable boardsArray. Head to the end of this declaration, which should look like this:
 
-<@{ @"number" : [NSNumber numberWithInt:7],
+`@{ @"number" : [NSNumber numberWithInt:7],
     @"name" : @"Mono HD",
     @"colorLight" : @"Light",
     @"colorDark"  : @"Dark"},
-nil];>
+nil];`
 
 Copy these four lines and adjust them, so that it looks like this:
 
