@@ -5,7 +5,7 @@ For a new board the following graphics and colors must be provided. The develope
 ![wood](https://user-images.githubusercontent.com/2091581/209406156-53dd5dbe-a222-487c-8e57-ed2cba6d31bd.png)
 ![arrow_up](https://user-images.githubusercontent.com/2091581/209406270-0e6979b6-b567-4829-8af8-2b1d6720c745.png)
 
-Here's the steps you need to perform to create a new board design:
+Here's the steps you need to perform to create a new board design (assuming you have forked hape42/dailygammon to your own repository):
 
 ## Step 1: pick the next number and create an issue that you're working on it
 
@@ -45,6 +45,8 @@ Now you should be able to build a new version of the DG app in xcode and run it 
 
 Not quite unexpectedly, your design will look exactly like the design you've copied. But as soon as you start changing assets in the asset catalog you will see them reflected in the simulator.
 
+## Step 3: adjust colors and images to your liking
+
 These are the files you change to change your design:
 
 ### Images:
@@ -76,4 +78,4 @@ These are the files you change to change your design:
 * ColorNumber: the color of the numbers of the points (1..24) shown above/below the points. Typically readable but not distracting.
 * ColorTint: the color in which many texts of the app are painted, might be something that fits to the overall look and feel of the design.
 
-
+Once you're done changing the images and colors, test your design in the simulator and use a pull request to get them into the DG code.
