@@ -47,8 +47,21 @@ Not quite unexpectedly, your design will look exactly like the design you've cop
 
 These are the files you change to change your design:
 
+### Images:
+
+* arrow_down, arrow_left, arrow_right, arrow_up, arrow_x (50 x 28): the arrows that show where the player's opponent has moved. I never change them.
+* background (any size, should be pretty large) the background that is shown behind the board. I assume it's scaled to the size of the board.
 * board (702 x 548): a copy of your board to be shown in the settings. First do the whole design, then take a screenshot and scale to the right size.
+* checker_lt (50 x 50): checker for the light color. You may want to also add 2x and 3x assets (100x100, 150x150) for slightly cleaner look on high-res devices
+* checker_dk (50 x 50): same for dark checkers.
+* cube1, cube2, cube4, cube8, cube16, cube32, cube64 (290 x 290): the representation of the doubling cube. Please note that unlike the real cube, a non-doubled cube shows "1" in the DG app, so you have to provide 7 images.
+* die_b1, die_b2, die_b3, die_b4, die_b5, die_b6 (250 x 250): the dice of the dark color (the original board is blue/yellow)
+* die_y1, die_y2, die_y3, die_y4, die_y5, die_y6 (250 x 250): same for the light color (from "yellow")
+* off_black_shadow, off_white_shadow (200 x 50): a checker that has been taken off the board that is stored in the right area - should visualize a vertical checker
+* off_black_last, off_white_last: not used (?)
+* point_dark_down, point_dark_up (50 x 250): a triangular dark point, facing down or up. Dark and light points should have different colors and are painted consecutively.
+* point_light_down, point_light_up (50 x 250): same for the light point.
 
-
+###Colors: 
     
 
