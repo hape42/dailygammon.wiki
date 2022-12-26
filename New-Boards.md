@@ -47,9 +47,8 @@ Not quite unexpectedly, your design will look exactly like the design you've cop
 
 These are the files you change to change your design:
 
-asset name | dimensions x, y | Explanation
------------+-----------------+------------
-board      | 702 x 548       | a copy of your board to be shown in the settings. First do the whole design, then take a screenshot.
+* board (702 x 548): a copy of your board to be shown in the settings. First do the whole design, then take a screenshot and scale to the right size.
+
 
     
 
