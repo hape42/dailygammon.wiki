@@ -41,6 +41,14 @@ Copy and paste the four lines above and adjust them, so that it looks like this:
     @"colorDark"  : @"Blue"},
 nil];></code></pre>
 
+Now you should be able to build a new version of the DG app in xcode and run it in the simulator; go to settings, scroll down (in the simulator, click+drag) and select your design.
+
+Not quite unexpectedly, your design will look exactly like the design you've copied. But as soon as you start changing assets in the asset catalog you will see them reflected in the simulator.
+
+These are the files you change to change your design:
+
+
+
 
     
 
