@@ -62,8 +62,18 @@ These are the files you change to change your design:
 * point_dark_down, point_dark_up (50 x 250): a triangular dark point, facing down or up. Dark and light points should have different colors and are painted consecutively.
 * point_light_down, point_light_up (50 x 250): same for the light point.
 
-**Please ensure to only use public domain / CC0 or properly licensed textures for your images. DG currently ha no section that allows attributing textures.**
+**Please ensure to only use public domain / CC0 or properly licensed textures for your images. DG has no page that shows attributed textures.**
 
 ###Colors: 
-    
+
+* ColorBarCentralStrip: the color of the thin vertical line that separates the left half of the board from the right one.
+* ColorBoard: the color of the board. If you're using a background texture then only the two trays holding checkers that have been taken off are painted in this color. Usually slightly arker or brighter than the average color of the background
+* ColorEdge: the color of the area around the board. Usually slightly darker or brighter than the average color of background and fitting to ColorBoard
+* ColorLabel1: label drawn around the name of the player playing the dark/blue checkers. Should be similar to the color of the checker_dk.
+* ColorLabel2: same for the label drawn around the name of the player with the light/yellow checkers.
+* ColorLabelText1: color of the name of the player with the dark checkers. Should be contrasting with ColorLabel1.
+ ColorLabelText2: Same for the other player. Please note that the "upper player" is shown in a button, but as you can select which color to play with in the settings you still have to have good colors for both colors.
+* ColorNumber: the color of the numbers of the points (1..24) shown above/below the points. Typically readable but not distracting.
+* ColorTint: the color in which many texts of the app are painted, might be something that fits to the overall look and feel of the design.
+
 
