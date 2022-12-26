@@ -27,17 +27,20 @@ To register your design you need to write (or rather copy/paste) a tiny bit of c
     @"colorDark"  : @"Dark"},
 nil];</code></pre>
 
-Copy these four lines and adjust them, so that it looks like this:
+Let's assume you want to add design #8, which you want to call "Incrediboard" and where the color of checkers are pink and blue.
+
+Copy and paste the four lines above and adjust them, so that it looks like this:
 <pre><code>
 <@{ @"number"     : [NSNumber numberWithInt:7],
     @"name"       : @"Mono HD",
     @"colorLight" : @"Light",
     @"colorDark"  : @"Dark"},
-@{ @"number".     : [NSNumber numberWithInt:7],
-    @"name"       : @"Mono HD",
-    @"colorLight" : @"Light",
-    @"colorDark"  : @"Dark"},
+@{ @"number".     : [NSNumber numberWithInt:8],
+    @"name"       : @"Incrediboard",
+    @"colorLight" : @"Pink",
+    @"colorDark"  : @"Blue"},
 nil];></code></pre>
+
 
     
 
