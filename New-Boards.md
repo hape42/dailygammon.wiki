@@ -62,6 +62,8 @@ These are the files you change to change your design:
 * point_dark_down, point_dark_up (50 x 250): a triangular dark point, facing down or up. Dark and light points should have different colors and are painted consecutively.
 * point_light_down, point_light_up (50 x 250): same for the light point.
 
+**Please ensure to only use public domain / CC0 or properly licensed textures for your images. DG currently ha no section that allows attributing textures.**
+
 ###Colors: 
     
 
