@@ -59,8 +59,7 @@ These are the files you change to change your design:
 * cube1, cube2, cube4, cube8, cube16, cube32, cube64 (290 x 290): the representation of the doubling cube. Please note that unlike the real cube, a non-doubled cube shows "1" in the DG app, so you have to provide 7 images.
 * die_b1, die_b2, die_b3, die_b4, die_b5, die_b6 (250 x 250): the dice of the dark color (the original board is blue/yellow)
 * die_y1, die_y2, die_y3, die_y4, die_y5, die_y6 (250 x 250): same for the light color (from "yellow")
-* off_black_shadow, off_white_shadow (200 x 50): a checker that has been taken off the board that is stored in the right area - should visualize a vertical checker
-* off_black_last, off_white_last: not used (?)
+* off_black_shadow, off_white_shadow (200 x 50): a checker that has been taken off the board that is stored in the tray on the right side - should visualize a vertical checker. Please ensure to add some space or shadow below the checker, or your vertical checkers will look like glued together.
 * point_dark_down, point_dark_up (50 x 250): a triangular dark point, facing down or up. Dark and light points should have different colors and are painted consecutively.
 * point_light_down, point_light_up (50 x 250): same for the light point.
 
@@ -69,7 +68,7 @@ These are the files you change to change your design:
 ### Colors: 
 
 * ColorBarCentralStrip: the color of the thin vertical line that separates the left half of the board from the right one.
-* ColorBoard: the color of the board. If you're using a background texture then only the two trays holding checkers that have been taken off are painted in this color. Usually slightly arker or brighter than the average color of the background
+* ColorBoard: the color of the board. If you're using a background texture then only the two trays holding checkers that have been taken off are painted in this color. If you don't use a background image, this color is used to paint the board background. Usually slightly arker or brighter than the average color of the background.
 * ColorEdge: the color of the area around the board. Usually slightly darker or brighter than the average color of background and fitting to ColorBoard
 * ColorLabel1: label drawn around the name of the player playing the dark/blue checkers. Should be similar to the color of the checker_dk.
 * ColorLabel2: same for the label drawn around the name of the player with the light/yellow checkers.
