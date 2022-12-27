@@ -79,3 +79,7 @@ These are the files you change to change your design:
 * ColorTint: the color in which many texts of the app are painted, might be something that fits to the overall look and feel of the design.
 
 Once you're done changing the images and colors, test your design in the simulator and use a pull request to get them into the DG code.
+
+And for reference, here's the mighty hand-written commented board with all images and colors.
+
+![IMG_0584](https://user-images.githubusercontent.com/25194620/209681361-77437321-9985-4afc-b690-d499efb159d3.jpg)
