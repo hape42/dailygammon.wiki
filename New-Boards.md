@@ -71,13 +71,18 @@ These are the files you change to change your design:
  </tr>
 </table>
 
-* background (any size, should be pretty large) the background that is shown behind the board. Ii will be scaled to the size of the board. Better down scale than up scale 😉 This Example is 1109 × 925 pixels. But a background image does not necessarily have to exist. If it does not exist, the board is painted with the background color (**ColorBoard**). 
+* background (any size, should be pretty large) the background that is shown behind the board. It will be scaled to the size of the board. Better down scale than up scale 😉 This Example is 1109 × 925 pixels. But a background image does not necessarily have to exist. If it does not exist, the board is painted with the background color (**ColorBoard**). 
 ![background](https://user-images.githubusercontent.com/2091581/209977836-e1fa90ce-f024-4b28-9dd1-2d3a1fcf2775.png)
 
 * board (702 x 548): a copy of your board to be shown in the settings. First do the whole design, then take a screenshot and scale to the right size.![wood](https://user-images.githubusercontent.com/2091581/209977727-13d6879f-d383-447d-bc16-f558fefa4c92.png)
 
-* checker_lt (50 x 50): checker for the light color. You may want to also add 2x and 3x assets (100x100, 150x150) for slightly cleaner look on high-res devices
+* checker_lt (50 x 50): checker for the light color. You may want to also add 2x and 3x assets (100x100, 150x150) for slightly cleaner look on high-res devices. The checkers can also be larger, for example 500x500. They will then be scaled down accordingly.
+
+![white_checker](https://user-images.githubusercontent.com/2091581/209979175-c9956d88-8289-4f62-a4e5-a3100e516c89.png)
 * checker_dk (50 x 50): same for dark checkers.
+
+![black_checker](https://user-images.githubusercontent.com/2091581/209979316-5583deb2-ec4c-4298-b7e3-cb0799a803d4.png)
+
 * cube1, cube2, cube4, cube8, cube16, cube32, cube64 (290 x 290): the representation of the doubling cube. Please note that unlike the real cube, a non-doubled cube shows "1" in the DG app, so you have to provide 7 images.
 * die_b1, die_b2, die_b3, die_b4, die_b5, die_b6 (250 x 250): the dice of the dark color (the original board is blue/yellow)
 * die_y1, die_y2, die_y3, die_y4, die_y5, die_y6 (250 x 250): same for the light color (from "yellow")
