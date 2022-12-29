@@ -4,7 +4,6 @@ Only a few steps are necessary.
 For a new board the following graphics and colors must be provided. The developers can then add this in a few minutes and all users of the app can use the new boards.
 
 ![wood](https://user-images.githubusercontent.com/2091581/209406156-53dd5dbe-a222-487c-8e57-ed2cba6d31bd.png)
-![arrow_up](https://user-images.githubusercontent.com/2091581/209406270-0e6979b6-b567-4829-8af8-2b1d6720c745.png)
 
 If you "only" want to design a board, but have no idea about the code, that's no problem either. Just jump to step 3, download the zip and follow the instructions. If you then send us a zip file with the changed images, we will gladly install it. 
 
@@ -54,7 +53,24 @@ These are the files you change to change your design:
 
 ### Images:
 
-* arrow_down, arrow_left, arrow_right, arrow_up, arrow_x (50 x 28): the arrows that show where the player's opponent has moved. I never change them.
+* arrow_down, arrow_left, arrow_right, arrow_up, arrow_x (50 x 28): the arrows that show where the player's opponent has moved. Actually, you only have to change something here if the white arrows do not fit to the board background. If these elements are changed, please make sure that the image is much larger than the visible arrows. The transparent border is important so that the arrows can be positioned correctly on the board.
+<table align="center">
+  <tr>
+    <th>arrow_down</th>
+    <th>arrow_left</th>
+     <th> arrow_up </th>
+    <th> arrow_right </th>
+    <th> arrow_x </th>
+ </tr>
+  <tr>
+    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209942179-350c7301-279a-4bd5-b22c-2bc43020ade6.png"></td>
+    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209943083-9b705045-009e-4363-add1-7377e3b665a9.png"></td>
+    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209406270-0e6979b6-b567-4829-8af8-2b1d6720c745.png"></td>
+    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209943540-17f53765-9bd8-4e90-9328-9a1cabbe1eec.png"></td>
+    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209943578-0b35a580-8bc2-458d-958d-95d39fe0bee5.png"></td>
+ </tr>
+</table>
+
 * background (any size, should be pretty large) the background that is shown behind the board. I assume it's scaled to the size of the board.
 * board (702 x 548): a copy of your board to be shown in the settings. First do the whole design, then take a screenshot and scale to the right size.
 * checker_lt (50 x 50): checker for the light color. You may want to also add 2x and 3x assets (100x100, 150x150) for slightly cleaner look on high-res devices
