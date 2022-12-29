@@ -84,27 +84,6 @@ These are the files you change to change your design:
 ![black_checker](https://user-images.githubusercontent.com/2091581/209979316-5583deb2-ec4c-4298-b7e3-cb0799a803d4.png)
 
 * cube1, cube2, cube4, cube8, cube16, cube32, cube64 (290 x 290): the representation of the doubling cube. Please note that unlike the real cube, a non-doubled cube shows "1" in the DG app, so you have to provide 7 images.
-<table align="center">
-  <tr>
-    <th> cube1 </th>
-    <th> cube2 </th>
-    <th> cube4 </th>
-    <th> cube8 </th>
-    <th> cube16 </th>
-    <th> cube32 </th>
-    <th> cube64 </th>
- </tr>
-  <tr>
-    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209979718-c8816613-aece-4b23-baf6-9fc8a79c6e63.png" width="50" height="50></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209979718-c8816613-aece-4b23-baf6-9fc8a79c6e63.png" width="50" height="50></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209979718-c8816613-aece-4b23-baf6-9fc8a79c6e63.png" width="50" height="50></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209979718-c8816613-aece-4b23-baf6-9fc8a79c6e63.png" width="50" height="50></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209979718-c8816613-aece-4b23-baf6-9fc8a79c6e63.png" width="50" height="50></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209979718-c8816613-aece-4b23-baf6-9fc8a79c6e63.png" width="50" height="50></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209979718-c8816613-aece-4b23-baf6-9fc8a79c6e63.png" width="50" height="50></td>
- </tr>
-</table>
-
 * die_b1, die_b2, die_b3, die_b4, die_b5, die_b6 (250 x 250): the dice of the dark color (the original board is blue/yellow)
 * die_y1, die_y2, die_y3, die_y4, die_y5, die_y6 (250 x 250): same for the light color (from "yellow")
 * off_black_shadow, off_white_shadow (200 x 50): a checker that has been taken off the board that is stored in the tray on the right side - should visualize a vertical checker. Please ensure to add some space or shadow below the checker, or your vertical checkers will look like glued together.
