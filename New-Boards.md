@@ -150,7 +150,18 @@ These are the files you change to change your design:
  </tr>
 </table>
 
-* off_black_shadow, off_white_shadow (200 x 50): a checker that has been taken off the board that is stored in the tray on the right side - should visualize a vertical checker. Please ensure to add some space or shadow below the checker, or your vertical checkers will look like glued together.
+* **off_dark, off_light** (200 x 50): a checker that has been taken off the board that is stored in the tray on the right side - should visualize a vertical checker. Please ensure to add some space or shadow below the checker, or your vertical checkers will look like glued together.
+<table align="center">
+  <tr>
+    <th> off_dark </th>
+    <th> off_light </th>
+ </tr>
+  <tr>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/off_dark.png" "></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/off_light.png" ></td>
+  </tr>
+</table>
+
 * point_dark_down, point_dark_up (50 x 250): a triangular dark point, facing down or up. Dark and light points should have different colors and are painted consecutively.
 * point_light_down, point_light_up (50 x 250): same for the light point.
 
