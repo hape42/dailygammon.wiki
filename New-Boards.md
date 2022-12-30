@@ -53,7 +53,7 @@ These are the files you change to change your design:
 
 ### Images:
 
-* **arrow_down, arrow_left, arrow_right, arrow_up, arrow_x** Minimum size 50 x 28. The arrows that show where the player's opponent has moved. Actually, you only have to change something here if the white arrows do not fit to the board background. If these elements are changed, please make sure that the image is much larger than the visible arrows. The transparent border is important so that the arrows can be positioned correctly on the board.
+* **arrow_down, arrow_left, arrow_right, arrow_up, arrow_x** Size 250 width x 140 height. The arrows that show where the player's opponent has moved. Actually, you only have to change something here if the white arrows do not fit to the board background. If these elements are changed, please make sure that the image is much larger than the visible arrows. The transparent border is important so that the arrows can be positioned correctly on the board.
 <table align="center">
   <tr>
     <th>arrow_down</th>
