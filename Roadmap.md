@@ -4,6 +4,8 @@ _This is a living document containing daily gammon app team's current priorities
 
 The following is a summary of the team's backlog for the next few months. Some completed items are included to provide the context and progress of the work.
 
+The order of the items here is purely random and has nothing to do with prioritization.
+Depending on who joins the team, the points will be worked off as the mood takes us. Just remember to have fun. 
 (Scroll to [Release Notes](https://github.com/hape42/dailygammon/wiki/Roadmap#release-notes))
 
 ## Code revision
@@ -31,6 +33,28 @@ Could you implement a chat history? Something like WhatsApp? Where then automati
 >Would be great to have iOS notifications when it's my turn to move/invited to a new game in the future if possible.
 
 To do this, the app must continuously connect to the dailygammon server at all times and check if there is a match to play. This costs data volume and battery. In addition, apple does not display the badge (the red number on the app icon) 100% correctly. It is an interesting issue for the developer. Maybe that's why I'll tackle it in the near future.
+
+## Trying out different moves requires roundtrips to DG 
+Trying out different moves before submitting one is very tedious - undoing a move will cause a server roundtrip, which takes a few seconds. This makes playing different moves, seeing how the position looks, undoing them, slower and less enjoyable as it should be.
+
+## Add "final comment" before leaving a match and show it the next time I continue it
+Probably also a big one as it requires some persistance of match comments:
+
+In some matches you submit your final move, get the alert that allows you to send a chat message. It would be great to have a functionality in thi alert that allows me to write down a personal note like "don't forget to double when this match continues". The next time I enter this match, this note is shown, e.g. in another alert, so I remember what I wanted to do.
+
+## PlayMatch.m
+Playmatch and iphonePlaymatch should be merged.
+
+Very likely, you can also outsource many methods.
+
+This is from the early days of the project. In the initial phase, the focus was only on the iPad. This was then copied and tried to adapt to the iphone.
+
+This resulted in two 2500 line monsters. This must be urgently cleaned up and decluttered.
+
+But here is to proceed with much caution, these are the central functions of the app
+
+The chats should sometime be a separate module (class / method), but the complexity of the 2500 line monster has always deterred me.
+
 # Release Notes
 
 * v1.4.4
