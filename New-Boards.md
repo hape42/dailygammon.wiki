@@ -74,7 +74,7 @@ These are the files you change to change your design:
 * background (any size, should be pretty large) the background that is shown behind the board. It will be scaled to the size of the board. Better down scale than up scale 😉 This Example is 1109 × 925 pixels. But a background image does not necessarily have to exist. If it does not exist, the board is painted with the background color (**ColorBoard**). 
 ![background](https://user-images.githubusercontent.com/2091581/209977836-e1fa90ce-f024-4b28-9dd1-2d3a1fcf2775.png)
 
-* board (702 x 548): a copy of your board to be shown in the settings. First do the whole design, then take a screenshot and scale to the right size.![wood](https://user-images.githubusercontent.com/2091581/209977727-13d6879f-d383-447d-bc16-f558fefa4c92.png)
+* board (702 x 548): a copy of your board to be shown in the settings. First do the whole design, then take a screenshot and scale to the right size.Of course, this can only be done by the developers in the simulator. If you "only" submit a design, we will do this step for you.![wood](https://user-images.githubusercontent.com/2091581/209977727-13d6879f-d383-447d-bc16-f558fefa4c92.png)
 
 * **checker_lt** & **checker_dk** : Minimum size 100 x 100. Checker for the light and dark color. The checkers can also be larger, for example 500x500. They will then be scaled down accordingly.
 <table align="center">
