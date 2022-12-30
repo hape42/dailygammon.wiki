@@ -110,8 +110,46 @@ These are the files you change to change your design:
  </tr>
 </table>
 
-* die_b1, die_b2, die_b3, die_b4, die_b5, die_b6 (250 x 250): the dice of the dark color (the original board is blue/yellow)
-* die_y1, die_y2, die_y3, die_y4, die_y5, die_y6 (250 x 250): same for the light color (from "yellow")
+* **die_b1, die_b2, die_b3, die_b4, die_b5, die_b6** (250 x 250): the dice of the dark color (the original board is blue/yellow)
+<table align="center">
+  <tr>
+    <th> die_b1 </th>
+    <th> die_b2 </th>
+    <th> die_b3 </th>
+    <th> die_b4 </th>
+    <th> die_b5 </th>
+    <th> die_b6 </th>
+ </tr>
+  <tr>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/die_b1.png" width="50" height="50"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/die_b2.png" width="50" height="50"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/die_b3.png" width="50" height="50"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/die_b4.png" width="50" height="50"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/die_b5.png" width="50" height="50"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/die_b6.png" width="50" height="50"></td>
+ </tr>
+</table>
+
+* **die_y1, die_y2, die_y3, die_y4, die_y5, die_y6** (250 x 250): same for the light color (from "yellow")
+<table align="center">
+  <tr>
+    <th> die_y1 </th>
+    <th> die_y2 </th>
+    <th> die_y3 </th>
+    <th> die_y4 </th>
+    <th> die_y5 </th>
+    <th> die_y6 </th>
+ </tr>
+  <tr>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/die_y1.png" width="50" height="50"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/die_y2.png" width="50" height="50"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/die_y3.png" width="50" height="50"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/die_y4.png" width="50" height="50"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/die_y5.png" width="50" height="50"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/die_y6.png" width="50" height="50"></td>
+ </tr>
+</table>
+
 * off_black_shadow, off_white_shadow (200 x 50): a checker that has been taken off the board that is stored in the tray on the right side - should visualize a vertical checker. Please ensure to add some space or shadow below the checker, or your vertical checkers will look like glued together.
 * point_dark_down, point_dark_up (50 x 250): a triangular dark point, facing down or up. Dark and light points should have different colors and are painted consecutively.
 * point_light_down, point_light_up (50 x 250): same for the light point.
