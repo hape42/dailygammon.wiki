@@ -21,7 +21,16 @@ very many warnings (>100) have to be processed
 ## Rating Chart
 the current graphics library is outdated. A more modern library with zoom options and a more elegant display would be great.
 
+## Improve Chat
+It would be great if I could select text blocks or phrases in the chat window. This would speed up the game enormously and save typing the same standard phrases over and over again.
 
+## Chat history
+Could you implement a chat history? Something like WhatsApp? Where then automatically always my conversations from games and messages with a player are stored.
+
+## iOS notifications
+>Would be great to have iOS notifications when it's my turn to move/invited to a new game in the future if possible.
+
+To do this, the app must continuously connect to the dailygammon server at all times and check if there is a match to play. This costs data volume and battery. In addition, apple does not display the badge (the red number on the app icon) 100% correctly. It is an interesting issue for the developer. Maybe that's why I'll tackle it in the near future.
 # Release Notes
 
 * v1.4.4
