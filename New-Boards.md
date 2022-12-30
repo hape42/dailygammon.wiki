@@ -76,12 +76,17 @@ These are the files you change to change your design:
 
 * board (702 x 548): a copy of your board to be shown in the settings. First do the whole design, then take a screenshot and scale to the right size.![wood](https://user-images.githubusercontent.com/2091581/209977727-13d6879f-d383-447d-bc16-f558fefa4c92.png)
 
-* checker_lt (50 x 50): checker for the light color. You may want to also add 2x and 3x assets (100x100, 150x150) for slightly cleaner look on high-res devices. The checkers can also be larger, for example 500x500. They will then be scaled down accordingly.
-
-![white_checker](https://user-images.githubusercontent.com/2091581/209979175-c9956d88-8289-4f62-a4e5-a3100e516c89.png)
-* checker_dk (50 x 50): same for dark checkers.
-
-![black_checker](https://user-images.githubusercontent.com/2091581/209979316-5583deb2-ec4c-4298-b7e3-cb0799a803d4.png)
+* **checker_lt** & **checker_dk** : Minimum size 100 x 100. Checker for the light and dark color. The checkers can also be larger, for example 500x500. They will then be scaled down accordingly.
+<table align="center">
+  <tr>
+    <th>checker_lt</th>
+    <th>checker_dk</th>
+ </tr>
+  <tr>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/checker_lt.png" width="50" height="50"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/checker_dk.png" width="50" height="50"></td>
+  </tr>
+</table>
 
 * cube1, cube2, cube4, cube8, cube16, cube32, cube64 (290 x 290): the representation of the doubling cube. Please note that unlike the real cube, a non-doubled cube shows "1" in the DG app, so you have to provide 7 images.
 * die_b1, die_b2, die_b3, die_b4, die_b5, die_b6 (250 x 250): the dice of the dark color (the original board is blue/yellow)
