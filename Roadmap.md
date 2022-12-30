@@ -2,7 +2,7 @@ _This is a living document containing daily gammon app team's current priorities
 
 # Future
 
-The following is a summary of the team's backlog for the next few months. Some completed items (either in a release or master branch) are included to provide the context and progress of the work.
+The following is a summary of the team's backlog for the next few months. Some completed items are included to provide the context and progress of the work.
 
 (Scroll to [Release Notes](https://github.com/hape42/dailygammon/wiki/Roadmap#release-notes))
 
