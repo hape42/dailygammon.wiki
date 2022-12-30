@@ -157,13 +157,22 @@ These are the files you change to change your design:
     <th> off_light </th>
  </tr>
   <tr>
-    <td align="center"><img src="https://www.hape42.de/DG/Assets/off_dark.png" "></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/off_dark.png" ></td>
     <td align="center"><img src="https://www.hape42.de/DG/Assets/off_light.png" ></td>
   </tr>
 </table>
 
-* point_dark_down, point_dark_up (50 x 250): a triangular dark point, facing down or up. Dark and light points should have different colors and are painted consecutively.
-* point_light_down, point_light_up (50 x 250): same for the light point.
+* point_dark, point_light Minimum size 100 x 500. A triangular dark point, facing down or up. Dark and light points should have different colors and are painted consecutively.We only need triangular facing down, we turning that in code.
+<table align="center">
+  <tr>
+    <th> point_dark </th>
+    <th> point_light </th>
+ </tr>
+  <tr>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/point_dark.png" width="50" height="250"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/point_light.png" width="50" height="250"></td>
+  </tr>
+</table>
 
 **Please ensure to only use public domain / CC0 or properly licensed textures for your images. DG has no page that shows names for textures with attribution licenses.**
 
