@@ -6,12 +6,21 @@ The following is a summary of the team's backlog for the next few months. Some c
 
 (Scroll to [Release Notes](https://github.com/hape42/dailygammon/wiki/Roadmap#release-notes))
 
-## Topic 1
-## Topic 2
-## Topic 3
-## Topic 4
-## Topic 5
-## Topic 6
+## Code revision
+The code was originally developed by one person. It was never originally intended that others would need to understand the code. Much of it has grown over time and has become far too large and confusing. The code needs to be reworked class by class and method by method. 
+
+## More Boards
+The currently released version is fixed to 4 possible boards. The board selection must be restructured so that any number of boards can be displayed and selected. New boards must be easy to integrate into the app.
+
+## Chat Problems 
+There are always problems that are somehow related to the chat . It is very difficult to find the right place to fix the chat issues effectively. Before that, the code must be restructured and divided into smaller classes. This is a job that only an expert or someone with a lot of experience can do. 
+
+## replace deprecated methods
+very many warnings (>100) have to be processed
+
+## Rating Chart
+the current graphics library is outdated. A more modern library with zoom options and a more elegant display would be great.
+
 
 # Release Notes
 
