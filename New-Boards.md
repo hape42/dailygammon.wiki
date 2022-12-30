@@ -63,11 +63,11 @@ These are the files you change to change your design:
     <th> arrow_x </th>
  </tr>
   <tr>
-    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209942179-350c7301-279a-4bd5-b22c-2bc43020ade6.png"></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209943083-9b705045-009e-4363-add1-7377e3b665a9.png"></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209406270-0e6979b6-b567-4829-8af8-2b1d6720c745.png"></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209943540-17f53765-9bd8-4e90-9328-9a1cabbe1eec.png"></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/2091581/209943578-0b35a580-8bc2-458d-958d-95d39fe0bee5.png"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/arrow_down.png" width="50" height="28"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/arrow_left.png" width="50" height="28"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/arrow_up.png" width="50" height="28"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/arrow_right.png" width="50" height="28"></td>
+    <td align="center"><img src="https://www.hape42.de/DG/Assets/arrow_x.png" width="50" height="28"></td>
  </tr>
 </table>
 
