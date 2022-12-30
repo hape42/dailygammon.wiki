@@ -178,15 +178,15 @@ These are the files you change to change your design:
 
 ### Colors: 
 
-* ColorBarCentralStrip: the color of the thin vertical line that separates the left half of the board from the right one.
-* ColorBoard: the color of the board. If you're using a background texture then only the two trays holding checkers that have been taken off are painted in this color. If you don't use a background image, this color is used to paint the board background. Usually slightly arker or brighter than the average color of the background.
-* ColorEdge: the color of the area around the board. Usually slightly darker or brighter than the average color of background and fitting to ColorBoard
-* ColorLabel1: label drawn around the name of the player playing the dark/blue checkers. Should be similar to the color of the checker_dk.
-* ColorLabel2: same for the label drawn around the name of the player with the light/yellow checkers.
-* ColorLabelText1: color of the name of the player with the dark checkers. Should be contrasting with ColorLabel1.
- ColorLabelText2: Same for the other player. Please note that the "upper player" is shown in a button, but as you can select which color to play with in the settings you still have to have good colors for both colors.
-* ColorNumber: the color of the numbers of the points (1..24) shown above/below the points. Typically readable but not distracting.
-* ColorTint: the color in which many texts of the app are painted, might be something that fits to the overall look and feel of the design.
+* **ColorBarCentralStrip**: the color of the thin vertical line that separates the left half of the board from the right one.
+* **ColorBoard**: the color of the board. If you're using a background texture then only the two trays holding checkers that have been taken off are painted in this color. If you don't use a background image, this color is used to paint the board background. Usually slightly arker or brighter than the average color of the background.
+* **ColorEdge**: the color of the area around the board. Usually slightly darker or brighter than the average color of background and fitting to ColorBoard
+* **ColorLabel1**: label drawn around the name of the player playing the dark/blue checkers. Should be similar to the color of the checker_dk.
+* **ColorLabel2**: same for the label drawn around the name of the player with the light/yellow checkers.
+* **ColorLabelText1**: color of the name of the player with the dark checkers. Should be contrasting with ColorLabel1.
+ **ColorLabelText2**: Same for the other player. Please note that the "upper player" is shown in a button, but as you can select which color to play with in the settings you still have to have good colors for both colors.
+* **ColorNumber**: the color of the numbers of the points (1..24) shown above/below the points. Typically readable but not distracting.
+* **ColorTint**: the color in which many texts of the app are painted, might be something that fits to the overall look and feel of the design.
 
 Once you're done changing the images and colors, test your design in the simulator and use a pull request to get them into the DG code.
 
