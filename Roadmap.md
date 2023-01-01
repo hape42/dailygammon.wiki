@@ -11,6 +11,10 @@ Depending on who joins the team, the points will be worked off as the mood takes
 ## readme
 The complete readme text ([https://github.com/hape42/dailygammon](https://github.com/hape42/dailygammon)) would have to be rewritten when the first people participate in the project. As of today (13. November 2022), everything is described from my personal point of view. This is no longer correct, if it has become a community project.
 
+## active matches / active tournaments / Finished matches / tournament wins
+These are actually just tables that are relatively easy to implement. The most difficult part will be the parsing of the html page.  This could look similar to TopPage or GameLounge.
+On top 4 buttons active matches / active tournaments / Finished matches / tournament wins.
+Below that the context dependent filter possibilities.
 
 ## Code revision
 The code was originally developed by one person. It was never originally intended that others would need to understand the code. Much of it has grown over time and has become far too large and confusing. The code needs to be reworked class by class and method by method. 
