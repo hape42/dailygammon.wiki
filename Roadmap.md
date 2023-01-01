@@ -19,6 +19,12 @@ Below that the context dependent filter possibilities.
 ## Code revision
 The code was originally developed by one person. It was never originally intended that others would need to understand the code. Much of it has grown over time and has become far too large and confusing. The code needs to be reworked class by class and method by method. 
 
+## review matches
+A method has to be developed how to navigate through a match without playing.
+Surely you can use some of "playMatch".
+
+It is not yet clear how to get into the review mode in the app.  If someone has an idea, please send me a message.
+
 ## More Boards
 The currently released version is fixed to 4 possible boards. The board selection must be restructured so that any number of boards can be displayed and selected. New boards must be easy to integrate into the app.
 
