@@ -80,15 +80,15 @@ The chats should sometime be a separate module (class / method), but the complex
 
 * v1.4.4
 
-Major restructuring of much of the app's internal workings that you won't notice.
+  Major restructuring of much of the app's internal workings that you won't notice.
 
-New Features: 
-** new board Schemes: Wood HD, Metal HD, Mono HD, Unicorn, incl. much internal rework to support more board schemes.
-** about: app can now lead users who are interested in collaboration to the app's GitHub
+  New Features: 
+  * new board Schemes: Wood HD, Metal HD, Mono HD, Unicorn, incl. much internal rework to support more board schemes.
+  * about: app can now lead users who are interested in collaboration to the app's GitHub
 
-Bugfixes:
-** About: button "remind me later" appears only if not called directly
-** Game: clicking on opponent name crashed if opponent had a name that contained a space
+  Bugfixes:
+  * About: button "remind me later" appears only if not called directly
+  * Game: clicking on opponent name crashed if opponent had a name that contained a space
 
 
 * v1.4.3
