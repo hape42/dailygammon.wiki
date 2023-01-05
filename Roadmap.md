@@ -36,8 +36,10 @@ The currently released version is fixed to 4 possible boards. The board selectio
 ## Chat Problems 
 There are always problems that are somehow related to the chat . It is very difficult to find the right place to fix the chat issues effectively. Before that, the code must be restructured and divided into smaller classes. This is a job that only an expert or someone with a lot of experience can do. 
 
-## replace deprecated methods
+## replace deprecated methods and warnings
 very many warnings (>100) have to be processed
+
+Particularly, the app would feel much more intuitive (and dare I write "snazzier"?) if we could replace the synchronous network calls to DG with asynchronous ones and a good waiting animation. All these are marked as warnings but probably hard to fix...
 
 ## Rating Chart
 the current graphics library is outdated. A more modern library with zoom options and a more elegant display would be great.
