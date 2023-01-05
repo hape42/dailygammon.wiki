@@ -190,6 +190,7 @@ These are the files you change to change your design:
 
 Once you're done changing the images and colors, test your design in the simulator and use a pull request to get them into the DG code.
 
-And for reference, here's the mighty hand-written commented board with all images and colors.
+And for reference, here's a hand-written commented board with all images and colors.
 
-![IMG_0584](https://user-images.githubusercontent.com/25194620/209681361-77437321-9985-4afc-b690-d499efb159d3.jpg)
+![IMG_0584 2](https://user-images.githubusercontent.com/25194620/210772489-faaaa16c-bf85-4b8c-be8b-957dcce4ca81.jpg)
+
