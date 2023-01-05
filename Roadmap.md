@@ -83,7 +83,7 @@ The chats should sometime be a separate module (class / method), but the complex
   Major restructuring of much of the app's internal workings that you won't notice.
 
   New Features: 
-  * new board Schemes: Wood HD, Metal HD, Mono HD, Unicorn, incl. much internal rework to support more board schemes.
+  * new board schemes: Wood HD, Metal HD, Mono HD, Unicorn, incl. much internal rework to support more board schemes.
   * about: app can now lead users who are interested in collaboration to the app's GitHub
 
   Bugfixes:
