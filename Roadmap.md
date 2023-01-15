@@ -83,6 +83,8 @@ The chats should sometime be a separate module (class / method), but the complex
   Major restructuring of much of the app's internal workings that you won't notice.
 
   New Features: 
+  Overall, you can now customize the look of the app greatly by choosing from one of eight different board schemes and from one of four different button designs.
+
   * new board schemes: Wood HD, Metal HD, Mono HD, Unicorn, incl. much internal rework to support more board schemes.
   * button designs: user can now select one of four button styles (Outline, Gradient, Combined, Flat) in the settings.
   * about: app can now lead users who are interested in collaboration to the app's GitHub
