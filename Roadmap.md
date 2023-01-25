@@ -28,7 +28,7 @@ It is not yet clear how to get into the review mode in the app.  If someone has 
 ## tournament draw sheet
 Wherever a tournament name appears, the name should be a button that leads to the tournament tree.
 
-The draw sheet with all its brackets can certainly be represented visually beautiful. The herasuforderung will be here again the parsing of the html page.
+The draw sheet with all its brackets can certainly be represented visually beautiful. The challenge will be here again the parsing of the html page.
 
 ## More Boards
 The currently released version is fixed to 4 possible boards. The board selection must be restructured so that any number of boards can be displayed and selected. New boards must be easy to integrate into the app.
