@@ -78,6 +78,9 @@ The chats should sometime be a separate module (class / method), but the complex
 
 # Release Notes
 
+* v1.4.5
+   * Refresh Button on TopPage automatically repeats itself after 60 seconds after it was pressed once.
+
 * v1.4.4
 
   Major restructuring of much of the app's internal workings that you won't notice.
