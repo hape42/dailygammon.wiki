@@ -13,6 +13,7 @@ Here's the steps you need to perform to create a new board design (assuming you 
 
 * In xcode, go to the asset catalog and you should see folders named 1,2,3, ... 
 * Create a new folder with the next unused number, e.g. 8. Please don't skip numbers.
+* Click on this folder. On the right side you will see a column of the xcode UI with details of your folder. One line says "provides namespace" with an empty checkmark. Click this checkmark. (! - if you don't do this nothing will work)
 * Copy all assets in folder 5 to your folder, e.g. arrow_down, background, etc. For each of these assets you should provide new images or colors.
 * Create an issue here in github so that nobody else tries to pick the same number.
 
@@ -20,7 +21,7 @@ Here's the steps you need to perform to create a new board design (assuming you 
 
 To register your design you need to write (or rather copy/paste) a tiny bit of code. Don't worry, it's easy.
 
-* Open BoardSchemeVC.m
+* Open BoardSchemeVC.m in folder SetUp
 * At the beginning of this file you'll see the declaration of a variable boardsArray. Head to the end of this declaration, which should look like this:
 
 <pre><code>@{ @"number"      : [NSNumber numberWithInt:7],
