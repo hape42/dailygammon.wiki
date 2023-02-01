@@ -80,6 +80,7 @@ The chats should sometime be a separate module (class / method), but the complex
 
 * v1.4.5
    * Refresh Button on TopPage automatically repeats itself after 60 seconds after it was pressed once.
+   * Notifications and badge count when the app goes into the background.
 
 * v1.4.4
 
