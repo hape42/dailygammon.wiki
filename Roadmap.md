@@ -79,8 +79,9 @@ The chats should sometime be a separate module (class / method), but the complex
 # Release Notes
 
 * v1.4.5
-   * Refresh Button on TopPage automatically repeats itself after 60 seconds after it was pressed once.
-   * Notifications and badge count when the app goes into the background.
+   * Refresh Button on TopPage automatically requests the newest TopPage every 60 seconds after it was pressed once.
+   * Notifications and badge count when the app goes into the background: you will receive standard iOS notifications whenever an opponent makes a move in one of your matches.
+   * New board schemes: Steampunk and Sea. Redesigned the metal board.
 
 * v1.4.4
 
