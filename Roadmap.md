@@ -82,6 +82,11 @@ The chats should sometime be a separate module (class / method), but the complex
    * Refresh Button on TopPage automatically requests the newest TopPage every 60 seconds after it was pressed once.
    * Notifications and badge count when the app goes into the background: you will receive standard iOS notifications whenever an opponent makes a move in one of your matches.
    * New board schemes: Steampunk and Sea. Redesigned the metal board.
+   * new lists
+      * active matches
+      * finished matches
+      * active tournaments
+      * tournaments win
 
 * v1.4.4
 
