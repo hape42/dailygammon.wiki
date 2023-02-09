@@ -16,6 +16,8 @@ These are actually just tables that are relatively easy to implement. The most d
 On top 4 buttons active matches / active tournaments / Finished matches / tournament wins.
 Below that the context dependent filter possibilities.
 
+`Work in progress. Will very likely be delivered to the release 1.45`
+
 ## Code revision
 The code was originally developed by one person. It was never originally intended that others would need to understand the code. Much of it has grown over time and has become far too large and confusing. The code needs to be reworked class by class and method by method. 
 
@@ -30,8 +32,12 @@ Wherever a tournament name appears, the name should be a button that leads to th
 
 The draw sheet with all its brackets can certainly be represented visually beautiful. The challenge will be here again the parsing of the html page.
 
+`Work in progress. Will very likely be delivered to the release 1.45`
+
 ## More Boards
 The currently released version is fixed to 4 possible boards. The board selection must be restructured so that any number of boards can be displayed and selected. New boards must be easy to integrate into the app.
+
+`Work in progress. Will very likely be delivered to the release 1.45`
 
 ## Chat Problems 
 There are always problems that are somehow related to the chat . It is very difficult to find the right place to fix the chat issues effectively. Before that, the code must be restructured and divided into smaller classes. This is a job that only an expert or someone with a lot of experience can do. 
@@ -54,6 +60,8 @@ Could you implement a chat history? Something like WhatsApp? Where then automati
 >Would be great to have iOS notifications when it's my turn to move/invited to a new game in the future if possible.
 
 To do this, the app must continuously connect to the dailygammon server at all times and check if there is a match to play. This costs data volume and battery. In addition, apple does not display the badge (the red number on the app icon) 100% correctly. It is an interesting issue for the developer. Maybe that's why I'll tackle it in the near future.
+
+`Work in progress. Will very likely be delivered to the release 1.45`
 
 ## Trying out different moves requires roundtrips to DG 
 Trying out different moves before submitting one is very tedious - undoing a move will cause a server roundtrip, which takes a few seconds. This makes playing different moves, seeing how the position looks, undoing them, slower and less enjoyable as it should be.
@@ -87,7 +95,7 @@ The chats should sometime be a separate module (class / method), but the complex
       * finished matches
       * active tournaments
       * tournaments win
-
+   * tournament draw sheet
 * v1.4.4
 
   Major restructuring of much of the app's internal workings that you won't notice.
