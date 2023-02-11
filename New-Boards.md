@@ -72,7 +72,10 @@ These are the files you change to change your design:
  </tr>
 </table>
 
-* **background** (any size, should be pretty large) the background that is shown behind the board. It will be scaled to the size of the board. Better down scale than up scale 😉 This Example is 1109 × 925 pixels. But a background image does not necessarily have to exist. If it does not exist, the board is painted with the background color (**ColorBoard**). 
+* **background** (any size, should be pretty large, ideally 3:2 format) the background that is shown behind the board. It will be scaled to the size of the board. Better down scale than up scale 😉 This Example is 1109 × 925 pixels. But a background image does not necessarily have to exist. If it does not exist, the board is painted with the background color (**ColorBoard**). 
+
+If you see strange borders on the left/right side of your board, reduce the number of pixels it is wide by 1 or 2, or scale to an aspect ratio of 3:2.
+
 ![background](https://user-images.githubusercontent.com/2091581/209977836-e1fa90ce-f024-4b28-9dd1-2d3a1fcf2775.png)
 
 * **board** Minimum size (702 x 548): a copy of your board to be shown in the settings. First do the whole design, then take a screenshot and scale to the right size.Of course, this can only be done by the developers in the simulator. If you "only" submit a design, we will do this step for you.![wood](https://user-images.githubusercontent.com/2091581/209977727-13d6879f-d383-447d-bc16-f558fefa4c92.png)
