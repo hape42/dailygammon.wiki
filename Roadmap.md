@@ -93,9 +93,11 @@ The chats should sometime be a separate module (class / method), but the complex
    * new lists
       * active matches
       * finished matches
+         * export match for analyze
       * active tournaments
       * tournaments win
    * tournament draw sheet
+
 * v1.4.4
 
   Major restructuring of much of the app's internal workings that you won't notice.
