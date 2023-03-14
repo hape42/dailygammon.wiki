@@ -97,6 +97,7 @@ The chats should sometime be a separate module (class / method), but the complex
       * active tournaments
       * tournaments win
    * tournament draw sheet
+   * review matches
 
 * v1.4.4
 
