@@ -87,7 +87,7 @@ The chats should sometime be a separate module (class / method), but the complex
 # Release Notes
 
 * v1.4.5
-   * Significant performance and stability improvements. 
+   * Significant performance and stability improvements: Top page now loads much faster.
    * Refresh Button on TopPage automatically requests the newest TopPage every 60 seconds after it was pressed once. Just keep the app open to always get the newest changes.
    * Notifications and badge count when the app goes into the background: you will receive standard iOS notifications whenever an opponent makes a move in one of your matches.
    * New board schemes: Steampunk and Sea and improved metal board.
