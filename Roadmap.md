@@ -88,18 +88,17 @@ The chats should sometime be a separate module (class / method), but the complex
 
 * v1.4.5
    * Significant performance and stability improvements. 
-   * Refresh Button on TopPage automatically requests the newest TopPage every 60 seconds after it was pressed once.
+   * Refresh Button on TopPage automatically requests the newest TopPage every 60 seconds after it was pressed once. Just keep the app open to always get the newest changes.
    * Notifications and badge count when the app goes into the background: you will receive standard iOS notifications whenever an opponent makes a move in one of your matches.
-   * New board schemes: Steampunk and Sea. Redesigned the metal board.
+   * New board schemes: Steampunk and Sea and improved metal board.
    * new "lists" button in the top menu:
-      * active matches: an overview of all active matches, including option to see the current tournament bracket and the list of all moves of a match.
-      * finished matches
-         * export match for analyze
-      * active tournaments
-      * tournaments win
-   * tournament draw sheet
-   * review matches
+      * active matches: lists all active matches, with the option to see the current tournament bracket and a review that lists the moves of a match.
+      * active tournaments: lists all active tournaments, even ones where there is no active match, with the option to see the tournament bracket and your active match.
+      * finished matches: lists all your finished matches including review and export to file for analysis.
+      * tournaments wins: shows all tournaments you have ever won including the date and time of your victory.
    * Info that the new "Double Repeat" feature is not yet supported.
+
+Limitations: when reviewing a match you cannot yet click on a move to see the board after that move; clicking on the active game in active tournaments is not yet implemented.
 
 * v1.4.4
 
