@@ -96,6 +96,7 @@ The chats should sometime be a separate module (class / method), but the complex
      * Active tournaments: Lists all of your active tournaments, even ones where there is no active match, with the option to see the tournament bracket and your active match.
      * Finished matches: Lists all of your finished matches, including a review and the ability to export to a file for analysis.
      * Tournament wins: Shows all tournaments you have ever won, including the date and time of your victory.
+     The tournament bracket is a new UI that graphically shows the progress of a tournament. It offers the option to scroll to your most recent match ("find me").
    * Info that the new "Double Repeat" feature is not yet supported.
 
 Limitations: when reviewing a match you cannot yet click on a move to see the board after that move; clicking on the active game in active tournaments is not yet implemented.
