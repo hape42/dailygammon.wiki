@@ -87,15 +87,15 @@ The chats should sometime be a separate module (class / method), but the complex
 # Release Notes
 
 * v1.4.5
-   * Significant performance and stability improvements: Top page now loads much faster.
-   * Refresh Button on TopPage automatically requests the newest TopPage every 60 seconds after it was pressed once. Just keep the app open to always get the newest changes.
+   * Faster load times: We have made significant enhancements to the load time of DailyGammon's top page. You should notice a significant improvement in the speed at which the page loads.
+   * Refresh Button on TopPage: Once you've pressed the refresh button on the top page, the app will now automatically request the newest information every 60 seconds. Simply keep the app open, and you'll always receive the newest changes.
    * Notifications and badge count when the app goes into the background: you will receive standard iOS notifications whenever an opponent makes a move in one of your matches.
-   * New board schemes: Steampunk and Sea and improved metal board.
-   * new "lists" button in the top menu:
-      * active matches: lists all active matches, with the option to see the current tournament bracket and a review that lists the moves of a match.
-      * active tournaments: lists all active tournaments, even ones where there is no active match, with the option to see the tournament bracket and your active match.
-      * finished matches: lists all your finished matches including review and export to file for analysis.
-      * tournaments wins: shows all tournaments you have ever won including the date and time of your victory.
+   * New board schemes: We have added two new board schemes – Steampunk and Sea – as well as an improved metal board. These new designs add some variety and excitement to your gameplay experience.
+   * New "lists" button: We have added a new "lists" button in the top menu, which provides easy access to a variety of lists that can help you keep track of your matches and tournaments. Here's what's included:
+     * Active matches: Lists all of your active matches, with the option to see the current tournament bracket and a review that lists the moves of a match.
+     * Active tournaments: Lists all of your active tournaments, even ones where there is no active match, with the option to see the tournament bracket and your active match.
+     * Finished matches: Lists all of your finished matches, including a review and the ability to export to a file for analysis.
+     * Tournament wins: Shows all tournaments you have ever won, including the date and time of your victory.
    * Info that the new "Double Repeat" feature is not yet supported.
 
 Limitations: when reviewing a match you cannot yet click on a move to see the board after that move; clicking on the active game in active tournaments is not yet implemented.
