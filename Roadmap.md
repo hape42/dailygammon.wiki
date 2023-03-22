@@ -92,15 +92,14 @@ The chats should sometime be a separate module (class / method), but the complex
    * Notifications and badge count when the app goes into the background: you will receive standard iOS notifications whenever an opponent makes a move in one of your matches.
    * New board schemes: We have added four new board schemes – Steampunk, Sea, Traditional and Spring – as well as an improved metal board. These new designs add some variety and excitement to your gameplay experience.
    * New "lists" button: We have added a new "lists" button in the top menu, which provides easy access to a variety of lists that can help you keep track of your matches and tournaments. Here's what's included:
-     * Active matches: Lists all of your active matches, with the option to see the current tournament bracket and a review that lists the moves of a match.
+     * Active matches: Lists all of your active matches, with the option to see the current tournament bracket and review the match.
      * Active tournaments: Lists all of your active tournaments, even ones where there is no active match, with the option to see the tournament bracket and your active match.
      * Finished matches: Lists all of your finished matches, including a review and the ability to export to a file for analysis.
      * Tournament wins: Shows all tournaments you have ever won, including the date and time of your victory.
      The tournament bracket is a new UI that graphically shows the progress of a tournament. It offers the option to scroll to your most recent match ("find me").
+     * A new refiew feature shows the list of all moves of a match. Click on a move to see the respective position and replay your game forward or backward.
    * Bug fixes
    * Info that the new "Double Repeat" feature is not yet supported.
-
-Limitations: when reviewing a match you cannot yet click on a move to see the board after that move; clicking on the active game in active tournaments is not yet implemented.
 
 * v1.4.4
 
