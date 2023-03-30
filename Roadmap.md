@@ -97,7 +97,7 @@ The chats should sometime be a separate module (class / method), but the complex
      * Finished matches: Lists all of your finished matches, including a review and the ability to export to a file for analysis.
      * Tournament wins: Shows all tournaments you have ever won, including the date and time of your victory.
      The tournament bracket is a new UI that graphically shows the progress of a tournament. It offers the option to scroll to your most recent match ("find me").
-     * A new refiew feature shows the list of all moves of a match. Click on a move to see the respective position and replay your game forward or backward.
+     * A new review feature shows the list of all moves of a match. Click on a move to see the respective position and replay your game forward or backward.
    * Bug fixes
    * Info that the new "Double Repeat" feature is not yet supported.
 
