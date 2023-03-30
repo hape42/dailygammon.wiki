@@ -12,32 +12,19 @@ Depending on who joins the team, the points will be worked off as the mood takes
 The complete readme text ([https://github.com/hape42/dailygammon](https://github.com/hape42/dailygammon)) would have to be rewritten when the first people participate in the project. As of today (13. November 2022), everything is described from my personal point of view. This is no longer correct, if it has become a community project.
 
 ## active matches / active tournaments / Finished matches / tournament wins
-These are actually just tables that are relatively easy to implement. The most difficult part will be the parsing of the html page.  This could look similar to TopPage or GameLounge.
-On top 4 buttons active matches / active tournaments / Finished matches / tournament wins.
-Below that the context dependent filter possibilities.
 
-`Work in progress. Will very likely be delivered to the release 1.45`
+Provide a "back button" functionality that allows you to go back to the previous page - from review to e.g. finished matches to Top Page etc. 
 
 ## Code revision
 The code was originally developed by one person. It was never originally intended that others would need to understand the code. Much of it has grown over time and has become far too large and confusing. The code needs to be reworked class by class and method by method. 
 
 ## review matches
-A method has to be developed how to navigate through a match without playing.
-Surely you can use some of "playMatch".
 
-It is not yet clear how to get into the review mode in the app.  If someone has an idea, please send me a message.
-
-## tournament draw sheet
-Wherever a tournament name appears, the name should be a button that leads to the tournament tree.
-
-The draw sheet with all its brackets can certainly be represented visually beautiful. The challenge will be here again the parsing of the html page.
-
-`Work in progress. Will very likely be delivered to the release 1.45`
+Enhance match review by an overview page that shows a list of the games of a match, which makes it easier to select the match you're interested in for a review.
 
 ## More Boards
-The currently released version is fixed to 4 possible boards. The board selection must be restructured so that any number of boards can be displayed and selected. New boards must be easy to integrate into the app.
 
-`Work in progress. Will very likely be delivered to the release 1.45`
+By now we have a good selection of boards, but more is always better.
 
 ## Chat Problems 
 There are always problems that are somehow related to the chat . It is very difficult to find the right place to fix the chat issues effectively. Before that, the code must be restructured and divided into smaller classes. This is a job that only an expert or someone with a lot of experience can do. 
@@ -57,11 +44,9 @@ It would be great if I could select text blocks or phrases in the chat window. T
 Could you implement a chat history? Something like WhatsApp? Where then automatically always my conversations from games and messages with a player are stored.
 
 ## iOS notifications
->Would be great to have iOS notifications when it's my turn to move/invited to a new game in the future if possible.
 
-To do this, the app must continuously connect to the dailygammon server at all times and check if there is a match to play. This costs data volume and battery. In addition, apple does not display the badge (the red number on the app icon) 100% correctly. It is an interesting issue for the developer. Maybe that's why I'll tackle it in the near future.
+The current notification system is not perfect, but the best we can achieve without server-side changes from DG.
 
-`Work in progress. Will very likely be delivered to the release 1.45`
 
 ## Trying out different moves requires roundtrips to DG 
 Trying out different moves before submitting one is very tedious - undoing a move will cause a server roundtrip, which takes a few seconds. This makes playing different moves, seeing how the position looks, undoing them, slower and less enjoyable as it should be.
@@ -83,6 +68,10 @@ This resulted in two 2500 line monsters. This must be urgently cleaned up and de
 But here is to proceed with much caution, these are the central functions of the app
 
 The chats should sometime be a separate module (class / method), but the complexity of the 2500 line monster has always deterred me.
+
+## Revive the possibility to add a final comment to a match
+
+For stability reasons, the chat function is disabled on final moves in a game. This way sometimes a match ends not giving the player the chance to write the final "Thanks for the match, good luck next round" etc to the opponent, which is probably DG netiquette to do.
 
 # Release Notes
 
