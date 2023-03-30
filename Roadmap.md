@@ -18,9 +18,9 @@ Provide a "back button" functionality that allows you to go back to the previous
 ## Code revision
 The code was originally developed by one person. It was never originally intended that others would need to understand the code. Much of it has grown over time and has become far too large and confusing. The code needs to be reworked class by class and method by method. 
 
-## review matches
+## Consistent back button availability and handling
 
-Enhance match review by an overview page that shows a list of the games of a match, which makes it easier to select the match you're interested in for a review.
+Several views have no "back" functionality. You can always go back to the "top page", but if you're eg. going into finished matches, review a match, click on your opponent it would be convenient to go back to the match you're reviewing instead of starting over from the top page.
 
 ## More Boards
 
