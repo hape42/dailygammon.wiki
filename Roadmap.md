@@ -75,6 +75,10 @@ For stability reasons, the chat function is disabled on final moves in a game. T
 
 # Release Notes
 
+* v1.5.1
+   * bugFix preview match browse to last move
+   *
+
 * v1.5
    * Faster load times: We have made significant enhancements to the load time of DailyGammon's top page. You should notice a significant improvement in the speed at which the page loads.
    * Refresh Button on TopPage: Once you've pressed the refresh button on the top page, the app will now automatically request the newest information every 60 seconds. Simply keep the app open, and you'll always receive the newest changes.
