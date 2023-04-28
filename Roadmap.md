@@ -45,8 +45,7 @@ Could you implement a chat history? Something like WhatsApp? Where then automati
 
 A way to implement this would be to 
 * add a persistence (locally or in icloud), eg a Map Name -> list of chat strings, that stores all communication from or to a player in that map
-* add a new "communication overview" screen that shows all these strings in a list
-* add a button to the Player view that you get when clicking on a player name during the game that says "messages" or so, and that opens the communication overview
+* Enhance the dialog "quick message to <opponent>" to show shows all these strings in a list above/below the text field to enter a new message.
 * add code in the message dialogs to add user type messages and answers from opponents to the opponent's map
 * maybe even sync this with iCloud.
 
