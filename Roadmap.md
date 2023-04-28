@@ -43,6 +43,13 @@ It would be great if I could select text blocks or phrases in the chat window. T
 ## Chat history
 Could you implement a chat history? Something like WhatsApp? Where then automatically always my conversations from games and messages with a player are stored.
 
+A way to implement this would be to 
+* add a persistence (locally or in icloud), eg a Map Name -> list of chat strings, that stores all communication from or to a player in that map
+* add a new "communication overview" screen that shows all these strings in a list
+* add a button to the Player view that you get when clicking on a player name during the game that says "messages" or so, and that opens the communication overview
+* add code in the message dialogs to add user type messages and answers from opponents to the opponent's map
+* maybe even sync this with iCloud.
+
 ## iOS notifications
 
 The current notification system is not perfect, but the best we can achieve without server-side changes from DG.
