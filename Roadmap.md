@@ -83,7 +83,8 @@ For stability reasons, the chat function is disabled on final moves in a game. T
 
 * v1.5.2
    * **bugFix** "sort order". If you click on the column caption in the TopPage, you can have the list re-sorted. If this kind of sorting was set and the list became empty, the app crashed. 
-   *
+   * **bugFix** "Beaver".
+   * logout/login
 
 * v1.5.1
    * bugFix preview match browse to last move
