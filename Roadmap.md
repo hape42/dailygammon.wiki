@@ -82,10 +82,10 @@ For stability reasons, the chat function is disabled on final moves in a game. T
 # Release Notes
 
 * v1.5.2
-   * This version is a bugfix release, fixing three bugs:
-     * When using a custom sort order of your matches in the top page and the list of matches gets empty, the app no longer crashes. 
-     * The beaver functionality in money games now works properly.
-     * The logout button now logs you out properly.
+  This version is a bugfix release, fixing three bugs:
+  * When using a custom sort order of your matches in the top page and the list of matches gets empty, the app no longer crashes. 
+  * The beaver functionality in money games now works properly.
+  * The logout button now logs you out properly.
 
 * v1.5.1
    * bugFix preview match browse to last move
