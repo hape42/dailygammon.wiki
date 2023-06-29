@@ -81,6 +81,11 @@ For stability reasons, the chat function is disabled on final moves in a game. T
 
 # Release Notes
 
+* v1.5.3
+
+   * Rating is now displayed only for the logged in user
+
+
 * v1.5.2
 
   This version is a bugfix release, fixing three bugs:
