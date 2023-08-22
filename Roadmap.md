@@ -86,7 +86,7 @@ For stability reasons, the chat function is disabled on final moves in a game. T
    * Rating Chart is now displayed only for the logged in user
    * the old graphics library was replaced by a more modern one. For example, 2 finger zoom is now possible 
    * catched the message "There has been an internal error."
-
+   * "finished match" message. Player names are now buttons. Now you can easily congratulate your opponent if the server does not offer "finished match chat".
 
 * v1.5.2
 
