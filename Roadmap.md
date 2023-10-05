@@ -82,6 +82,7 @@ For stability reasons, the chat function is disabled on final moves in a game. T
 # Release Notes
 
 * v1.5.3
+   * list now with back button
    * bugFix "Lists -> active tournaments" if Tournament has not yet begun, app crashed
    * Rating Chart is now displayed only for the logged in user
    * the old graphics library was replaced by a more modern one. For example, 2 finger zoom is now possible 
