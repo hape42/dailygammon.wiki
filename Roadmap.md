@@ -81,6 +81,26 @@ For stability reasons, the chat function is disabled on final moves in a game. T
 
 # Release Notes
 
+* v1.5.3 - ChatGPT suggestion
+## New Features
+- **Tournament Navigation Improvement**
+  - A 'Back' button has been added to the tournament bracket view for better navigation through the tournament tree.
+- **Enhanced Rating Chart Visibility**
+  - Rating charts are now exclusive to the logged-in user, offering a more personalized and private experience.
+- **Upgraded Rating Chart Interactivity and Design**
+  - We've introduced a new graphics library for the rating chart, featuring pinch-to-zoom functionality and an updated look.
+
+## Communication Enhancements
+- **Direct Messaging from Finished Match Page**
+  - Players can now click on the opponent's name in the 'finished match' page to send messages directly, facilitating post-game communication.
+
+## Bug Fixes
+- **Stability Improvement for Tournament Lists**
+  - Resolved an issue where viewing a tournament that hasn't begun caused the app to crash.
+- **Error Handling**
+  - Enhanced handling of the "There has been an internal error" message to prevent disruptions.
+
+
 * v1.5.3
    * The tournament bracket that shows a tournament tree now features a back button.
    * The rating chart is now displayed only for the logged in user. This is convenient if you use several DG users.
