@@ -82,12 +82,12 @@ For stability reasons, the chat function is disabled on final moves in a game. T
 # Release Notes
 
 * v1.5.3
-   * list now with back button
-   * bugFix "Lists -> active tournaments" if Tournament has not yet begun, app crashed
-   * Rating Chart is now displayed only for the logged in user
-   * the old graphics library was replaced by a more modern one. For example, 2 finger zoom is now possible 
-   * catched the message "There has been an internal error."
-   * "finished match" message. Player names are now buttons. Now you can easily congratulate your opponent if the server does not offer "finished match chat".
+   * The tournament bracket that shows a tournament tree now features a back button.
+   * The rating chart is now displayed only for the logged in user. This is convenient if you use several DG users.
+   * The rating chart has been reworked; it now uses a new graphics library that supports pinch-to-zoom and looks better.
+   * The "finished match" page now supports directly sending messages: The player names are now buttons. By using them you can easily congratulate your opponent if the DG server does not offer "finished match chat".
+   * bugfix: "Lists -> active tournaments" : The app doesn't crash if you look at a tournament that has not yet begun.
+   * bugfix: catched the message "There has been an internal error."
 
 * v1.5.2
 
