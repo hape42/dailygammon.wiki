@@ -11,16 +11,8 @@ Depending on who joins the team, the points will be worked off as the mood takes
 ## readme
 The complete readme text ([https://github.com/hape42/dailygammon](https://github.com/hape42/dailygammon)) would have to be rewritten when the first people participate in the project. As of today (13. November 2022), everything is described from my personal point of view. This is no longer correct, if it has become a community project.
 
-## active matches / active tournaments / Finished matches / tournament wins
-
-Provide a "back button" functionality that allows you to go back to the previous page - from review to e.g. finished matches to Top Page etc. 
-
 ## Code revision
 The code was originally developed by one person. It was never originally intended that others would need to understand the code. Much of it has grown over time and has become far too large and confusing. The code needs to be reworked class by class and method by method. 
-
-## Consistent back button availability and handling
-
-Several views have no "back" functionality. You can always go back to the "top page", but if you're eg. going into finished matches, review a match, click on your opponent it would be convenient to go back to the match you're reviewing instead of starting over from the top page.
 
 ## More Boards
 
@@ -33,9 +25,6 @@ There are always problems that are somehow related to the chat . It is very diff
 very many warnings (>100) have to be processed
 
 Particularly, the app would feel much more intuitive (and dare I write "snazzier"?) if we could replace the synchronous network calls to DG with asynchronous ones and a good waiting animation. All these are marked as warnings but probably hard to fix...
-
-## Rating Chart
-the current graphics library is outdated. A more modern library with zoom options and a more elegant display would be great.
 
 ## Improve Chat
 It would be great if I could select text blocks or phrases in the chat window. This would speed up the game enormously and save typing the same standard phrases over and over again.
