@@ -178,6 +178,8 @@ If you see strange borders on the left/right side of your board, reduce the numb
   </tr>
 </table>
 
+* tray_light: Size 53x269 - the background of the tray in which your checkers go during bearoff. Ideally uses a shadow that simulates light shining from top left corner into the tray.
+
 **Please ensure to only use public domain / CC0 or properly licensed textures for your images. DG has no page that shows names for textures with attribution licenses.**
 
 ### Colors: 
