@@ -70,6 +70,10 @@ For stability reasons, the chat function is disabled on final moves in a game. T
 
 # Release Notes
 
+* v2.0
+   * ...
+   * ...
+
 * v1.5.3
    * The tournament bracket that shows a tournament tree now features a back button for easier navigation.
    * The rating chart is now displayed only for the logged in user. This is convenient if you use several DG users.
