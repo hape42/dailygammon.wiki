@@ -72,7 +72,8 @@ For stability reasons, the chat function is disabled on final moves in a game. T
 
 * v2.0
 
-Version 2 is a major update with many new features across the app:
+   Version 2 is a major update with many new features across the app:
+
    * Tiles: All lists are now using tiles to show more information on the screen.
    * Improved chat: A chat history shows you your complete past interaction with your opponent. Use chat text modules to write standard messages with a single tap.
    * Game Information: Improved display of information during the game - pip count, current match score shown more prominently.
