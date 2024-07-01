@@ -78,7 +78,10 @@ For stability reasons, the chat function is disabled on final moves in a game. T
    * Improved chat: A chat history shows you your complete past interaction with your opponent. Use chat text modules to write standard messages with a single tap.
    * Game Information: Improved display of information during the game - pip count, current match score shown more prominently.
    * Player info: click on a player's name to see a screen with information about that player including buttons to invite this player or send a message to her/him, the history of your conversation, and a private note you want to remember.
+   * ???? Support for DailyGammon's new "Double Repeat" matches.
    * Performance: Significant performance improvements when playing the game.
+   * Support for Umlauts and other special characters in chat.
+   * Slight visual improvements of the board.
    * Bugfixes and internal improvements.
 
 * v1.5.3
