@@ -79,7 +79,6 @@ For stability reasons, the chat function is disabled on final moves in a game. T
    * Support for Portrait mode and dynamic device orientation changes: You can now use the app in portrait and in landscape mode and switch whenever you want. For example, play a match in landscape mode and compose a message in portrait mode.
    * Game Information: Improved display of information during the game - pip count, current match score shown more prominently.
    * Player info: click on a player's name to see a screen with information about that player including buttons to invite this player or send a message to her/him, the history of your conversation, and a private note you want to remember.
-   * ???? Support for DailyGammon's new "Double Repeat" matches.
    * Performance: Significant performance improvements when playing the game.
    * Support for Umlauts and other special characters in chat.
    * Slight visual improvements of the board.
